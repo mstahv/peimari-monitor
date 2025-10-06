@@ -1,0 +1,7 @@
+target/
+APIKEY.txt
+peimari-monitor.properties
+*.class
+*.jar
+*.log
+.DS_Store

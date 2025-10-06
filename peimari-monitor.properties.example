@@ -1,0 +1,13 @@
+# Peimari Monitor Configuration
+
+# Directory to monitor for JSON files
+monitor.directory=c:\\Peimari
+
+# Check interval in seconds (default: 60)
+monitor.interval.seconds=60
+
+# API endpoint URL
+api.endpoint=https://pera.paimionrasti.fi/api/online
+
+# API key for authentication
+api.key=your-api-key-here
